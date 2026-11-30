@@ -1,0 +1,510 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Aanya",
+      "age": 19,
+      "photo": "https://picsum.photos/seed/coy-1/600/800",
+      "bio": "Will trade my playlist for your best chai spot.",
+      "city": "IIT Delhi",
+      "interests": [
+        "Music",
+        "Reading",
+        "Standup comedy"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 2,
+      "name": "Rohan",
+      "age": 26,
+      "photo": "https://picsum.photos/seed/coy-2/600/800",
+      "bio": "Overthinker by day, overachiever by night.",
+      "city": "Pune",
+      "interests": [
+        "Travel",
+        "Dance",
+        "Poetry"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 3,
+      "name": "Isha",
+      "age": 24,
+      "photo": "https://picsum.photos/seed/coy-3/600/800",
+      "bio": "Looking for someone to split fries with.",
+      "city": "NIT Trichy",
+      "interests": [
+        "Gaming",
+        "Art",
+        "Music"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 4,
+      "name": "Kabir",
+      "age": 22,
+      "photo": "https://picsum.photos/seed/coy-4/600/800",
+      "bio": "Bad at texting, great at showing up.",
+      "city": "Kolkata",
+      "interests": [
+        "Hiking",
+        "Anime",
+        "Travel"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 5,
+      "name": "Meera",
+      "age": 20,
+      "photo": "https://picsum.photos/seed/coy-5/600/800",
+      "bio": "Weekend plan: sleep, snacks, repeat.",
+      "city": "Mumbai",
+      "interests": [
+        "Coffee",
+        "Street food",
+        "Gaming"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 6,
+      "name": "Arjun",
+      "age": 27,
+      "photo": "https://picsum.photos/seed/coy-6/600/800",
+      "bio": "Can beat you at Mario Kart. Try me.",
+      "city": "Chandigarh",
+      "interests": [
+        "Gym",
+        "Cooking",
+        "Hiking"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 7,
+      "name": "Diya",
+      "age": 25,
+      "photo": "https://picsum.photos/seed/coy-7/600/800",
+      "bio": "Always up for a long walk and a longer chat.",
+      "city": "Gurugram",
+      "interests": [
+        "Cycling",
+        "Photography",
+        "Coffee"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 8,
+      "name": "Vivaan",
+      "age": 23,
+      "photo": "https://picsum.photos/seed/coy-8/600/800",
+      "bio": "Professional napper. Amateur chef.",
+      "city": "Christ University, Bangalore",
+      "interests": [
+        "Football",
+        "Coding",
+        "Gym"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 9,
+      "name": "Sara",
+      "age": 21,
+      "photo": "https://picsum.photos/seed/coy-9/600/800",
+      "bio": "Ask me about my favorite book. Regret nothing.",
+      "city": "Hyderabad",
+      "interests": [
+        "Movies",
+        "Cricket",
+        "Cycling"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 10,
+      "name": "Aditya",
+      "age": 19,
+      "photo": "https://picsum.photos/seed/coy-10/600/800",
+      "bio": "Here for good conversations and better memes.",
+      "city": "Ashoka University",
+      "interests": [
+        "Reading",
+        "Standup comedy",
+        "Football"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 11,
+      "name": "Naina",
+      "age": 26,
+      "photo": "https://picsum.photos/seed/coy-11/600/800",
+      "bio": "Will trade my playlist for your best chai spot.",
+      "city": "BITS Pilani",
+      "interests": [
+        "Dance",
+        "Poetry",
+        "Movies"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 12,
+      "name": "Ishaan",
+      "age": 24,
+      "photo": "https://picsum.photos/seed/coy-12/600/800",
+      "bio": "Overthinker by day, overachiever by night.",
+      "city": "Jaipur",
+      "interests": [
+        "Art",
+        "Music",
+        "Reading"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 13,
+      "name": "Tara",
+      "age": 22,
+      "photo": "https://picsum.photos/seed/coy-13/600/800",
+      "bio": "Looking for someone to split fries with.",
+      "city": "Lucknow",
+      "interests": [
+        "Anime",
+        "Travel",
+        "Dance"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 14,
+      "name": "Dev",
+      "age": 20,
+      "photo": "https://picsum.photos/seed/coy-14/600/800",
+      "bio": "Bad at texting, great at showing up.",
+      "city": "Delhi University",
+      "interests": [
+        "Street food",
+        "Gaming",
+        "Art"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 15,
+      "name": "Riya",
+      "age": 27,
+      "photo": "https://picsum.photos/seed/coy-15/600/800",
+      "bio": "Weekend plan: sleep, snacks, repeat.",
+      "city": "Symbiosis, Pune",
+      "interests": [
+        "Cooking",
+        "Hiking",
+        "Anime"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 16,
+      "name": "Karan",
+      "age": 25,
+      "photo": "https://picsum.photos/seed/coy-16/600/800",
+      "bio": "Can beat you at Mario Kart. Try me.",
+      "city": "Meerut",
+      "interests": [
+        "Photography",
+        "Coffee",
+        "Street food"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 17,
+      "name": "Anika",
+      "age": 23,
+      "photo": "https://picsum.photos/seed/coy-17/600/800",
+      "bio": "Always up for a long walk and a longer chat.",
+      "city": "IIT Delhi",
+      "interests": [
+        "Coding",
+        "Gym",
+        "Cooking"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 18,
+      "name": "Neil",
+      "age": 21,
+      "photo": "https://picsum.photos/seed/coy-18/600/800",
+      "bio": "Professional napper. Amateur chef.",
+      "city": "Pune",
+      "interests": [
+        "Cricket",
+        "Cycling",
+        "Photography"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 19,
+      "name": "Kiara",
+      "age": 19,
+      "photo": "https://picsum.photos/seed/coy-19/600/800",
+      "bio": "Ask me about my favorite book. Regret nothing.",
+      "city": "NIT Trichy",
+      "interests": [
+        "Standup comedy",
+        "Football",
+        "Coding"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 20,
+      "name": "Yash",
+      "age": 26,
+      "photo": "https://picsum.photos/seed/coy-20/600/800",
+      "bio": "Here for good conversations and better memes.",
+      "city": "Kolkata",
+      "interests": [
+        "Poetry",
+        "Movies",
+        "Cricket"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 21,
+      "name": "Zoya",
+      "age": 24,
+      "photo": "https://picsum.photos/seed/coy-21/600/800",
+      "bio": "Will trade my playlist for your best chai spot.",
+      "city": "Mumbai",
+      "interests": [
+        "Music",
+        "Reading",
+        "Standup comedy"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 22,
+      "name": "Reyansh",
+      "age": 22,
+      "photo": "https://picsum.photos/seed/coy-22/600/800",
+      "bio": "Overthinker by day, overachiever by night.",
+      "city": "Chandigarh",
+      "interests": [
+        "Travel",
+        "Dance",
+        "Poetry"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 23,
+      "name": "Pooja",
+      "age": 20,
+      "photo": "https://picsum.photos/seed/coy-23/600/800",
+      "bio": "Looking for someone to split fries with.",
+      "city": "Gurugram",
+      "interests": [
+        "Gaming",
+        "Art",
+        "Music"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 24,
+      "name": "Samar",
+      "age": 27,
+      "photo": "https://picsum.photos/seed/coy-24/600/800",
+      "bio": "Bad at texting, great at showing up.",
+      "city": "Christ University, Bangalore",
+      "interests": [
+        "Hiking",
+        "Anime",
+        "Travel"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 25,
+      "name": "Myra",
+      "age": 25,
+      "photo": "https://picsum.photos/seed/coy-25/600/800",
+      "bio": "Weekend plan: sleep, snacks, repeat.",
+      "city": "Hyderabad",
+      "interests": [
+        "Coffee",
+        "Street food",
+        "Gaming"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 26,
+      "name": "Aarav",
+      "age": 23,
+      "photo": "https://picsum.photos/seed/coy-26/600/800",
+      "bio": "Can beat you at Mario Kart. Try me.",
+      "city": "Ashoka University",
+      "interests": [
+        "Gym",
+        "Cooking",
+        "Hiking"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 27,
+      "name": "Sanya",
+      "age": 21,
+      "photo": "https://picsum.photos/seed/coy-27/600/800",
+      "bio": "Always up for a long walk and a longer chat.",
+      "city": "BITS Pilani",
+      "interests": [
+        "Cycling",
+        "Photography",
+        "Coffee"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 28,
+      "name": "Veer",
+      "age": 19,
+      "photo": "https://picsum.photos/seed/coy-28/600/800",
+      "bio": "Professional napper. Amateur chef.",
+      "city": "Jaipur",
+      "interests": [
+        "Football",
+        "Coding",
+        "Gym"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 29,
+      "name": "Pari",
+      "age": 26,
+      "photo": "https://picsum.photos/seed/coy-29/600/800",
+      "bio": "Ask me about my favorite book. Regret nothing.",
+      "city": "Lucknow",
+      "interests": [
+        "Movies",
+        "Cricket",
+        "Cycling"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 30,
+      "name": "Harsh",
+      "age": 24,
+      "photo": "https://picsum.photos/seed/coy-30/600/800",
+      "bio": "Here for good conversations and better memes.",
+      "city": "Delhi University",
+      "interests": [
+        "Reading",
+        "Standup comedy",
+        "Football"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 31,
+      "name": "Ira",
+      "age": 22,
+      "photo": "https://picsum.photos/seed/coy-31/600/800",
+      "bio": "Will trade my playlist for your best chai spot.",
+      "city": "Symbiosis, Pune",
+      "interests": [
+        "Dance",
+        "Poetry",
+        "Movies"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 32,
+      "name": "Manav",
+      "age": 20,
+      "photo": "https://picsum.photos/seed/coy-32/600/800",
+      "bio": "Overthinker by day, overachiever by night.",
+      "city": "Meerut",
+      "interests": [
+        "Art",
+        "Music",
+        "Reading"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 33,
+      "name": "Avni",
+      "age": 27,
+      "photo": "https://picsum.photos/seed/coy-33/600/800",
+      "bio": "Looking for someone to split fries with.",
+      "city": "IIT Delhi",
+      "interests": [
+        "Anime",
+        "Travel",
+        "Dance"
+      ],
+      "likesMe": true
+    },
+    {
+      "id": 34,
+      "name": "Rudra",
+      "age": 25,
+      "photo": "https://picsum.photos/seed/coy-34/600/800",
+      "bio": "Bad at texting, great at showing up.",
+      "city": "Pune",
+      "interests": [
+        "Street food",
+        "Gaming",
+        "Art"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 35,
+      "name": "Kavya",
+      "age": 23,
+      "photo": "https://picsum.photos/seed/coy-35/600/800",
+      "bio": "Weekend plan: sleep, snacks, repeat.",
+      "city": "NIT Trichy",
+      "interests": [
+        "Cooking",
+        "Hiking",
+        "Anime"
+      ],
+      "likesMe": false
+    },
+    {
+      "id": 36,
+      "name": "Dhruv",
+      "age": 21,
+      "photo": "https://picsum.photos/seed/coy-36/600/800",
+      "bio": "Can beat you at Mario Kart. Try me.",
+      "city": "Kolkata",
+      "interests": [
+        "Photography",
+        "Coffee",
+        "Street food"
+      ],
+      "likesMe": true
+    }
+  ],
+  "swipes": {},
+  "matches": []
+}
